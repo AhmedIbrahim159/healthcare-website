@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  padding: 0;
+  
+}
+
+
+html{
+  scroll-behavior: smooth;
+}
+:root{
+  --main-color:#1f2278;
+  --second-color:#f17732;
+  --btn-color:#565acf;
+}
+section , footer{
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  max-width: 100%;
+  padding: 25px 0px;
+  margin-top: 50px;
+}
+
+a{
+  text-decoration: none !important;
+
+}
+span{
+  display: block;
+}
+ul{
+  margin: 0;
+  padding: 0;
+}
+li{
+  list-style-type: none;
+}
+button{
+  text-align: center;
+  box-sizing: border-box;
+  height: 40px;
+  border-radius: 4px;
+
+}
+p{
+  line-height: 28px;
+}
+input{
+  box-sizing: border-box;
+  border: 1px solid #fff;
+  text-align: left;
+  padding: 5px 15px;
+  color: #333;
+  font-size: 16px;
+  
+}
+footer button {
+  background-color: var(--second-color);
+  width: 150px;
+  height: 50px;
+  border: 1px solid var(--second-color);
+  border-radius: 4px;
+  margin-top: 20px;
+  transition: .2s ease;
+}
+
+footer button a {
+  color: #fff;
+  font-size: 17px;
+  transition: .2s ease;
+
+}
+
+footer button:hover a {
+  color: #fff;
+}
+
+footer button:hover {
+  opacity: .8;
+}
+footer p{
+  display: flex;
+}
+footer h2{
+  color: var(--main-color);
+  font-size: 30px;
+  margin: 15px 0px;
+}
+footer ul{
+  margin-top: 20px;
+}
+footer ul li{
+  margin-top: 7px;
+}
+footer input {
+  border: 1px solid #ccc;
+  margin: 10px 0px;
+}
+footer .footer-bottom{
+  text-align: center;
+  margin-top: 5px;
+  padding: 5px 0px;
+
+}

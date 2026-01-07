@@ -1,0 +1,40 @@
+.banner{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    text-align: center;
+    padding: 25px 0px;
+    margin-top: 0;
+    background-color: #70b5ea;
+}
+.banner h2{
+    color: var(--main-color);
+    font-size: 90px;
+    margin: 20px 0px;
+    font-weight: bold;
+    line-height: 120px;
+}
+.banner li{
+    background-color: #565acf;
+    border: 1px solid #565acf;
+    text-align: center;
+    color: #fff;
+    height: 50px;
+    width: 300px;
+    line-height: 50px;
+    margin: 50px auto;
+    border-radius: 8px;
+    font-size: 17px;
+    text-transform: uppercase;
+}
+.banner li a{
+    color: #fff;
+    margin: 0px 7px; 
+}
+.contact{
+    margin: 30px 15%;
+    padding: 20px;
+    width: 70%;
+    border: 1px solid ;
+    border-radius: 5px;
+}
